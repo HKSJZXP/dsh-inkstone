@@ -18,7 +18,7 @@
 
 ```bash
 # GitHub
-dsh plugin --profile web add github:你的用户名/dsh-inkstone
+dsh plugin --profile web add github:HKSJZXP/dsh-inkstone
 
 # npm（如果已发布）
 dsh plugin --profile web add dsh-modian
@@ -36,7 +36,7 @@ dsh plugin --profile web add link:/path/to/dsh-inkstone
 
 ```powershell
 & "$env:LOCALAPPDATA\Programs\DeepSeek Harness\resources\runtime\cli\bin\dsh.cmd" `
-  plugin --profile desktop add github:你的用户名/dsh-inkstone
+  plugin --profile desktop add github:HKSJZXP/dsh-inkstone
 ```
 
 装之前先完全退出桌面版，装完再打开。
