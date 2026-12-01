@@ -3,6 +3,12 @@
 把 [书生·端砚（Intern InkStone）](https://discovery.intern-ai.org.cn/) 的 OpenAI 兼容网关接进
 [DeepSeek Harness](https://deepseek.ai/)，作为一个模型提供商。
 
+> **AI 生成声明**：本项目初版由 AI 编程助手（DeepSeek Harness / DeepSeek-V4）生成，作者做了人工审查，
+> 并在一台 Linux 的 DSH web 和一个 Wine 里的 Windows 桌面版上实际跑通。代码按 MIT 协议「原样」提供，
+> 使用前请自行评估风险；平台接口变化时可能失效。
+
+## 能干什么
+
 在**设置 → 端砚模型**里粘贴 API Key，验证通过后自动：
 
 - 把 Key 存进 DSH 的凭据存储（引用名 `MODIAN_API_KEY`，只写不读回）；
