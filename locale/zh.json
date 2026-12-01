@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "书生·端砚模型",
+    "description": "引导注册书生·端砚账号、创建 API Key，并把它的 OpenAI 兼容网关接入 DSH 的模型提供商。",
+    "detail": "docs/DETAIL.md"
+  }
+}

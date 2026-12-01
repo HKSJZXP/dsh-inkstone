@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Intern InkStone models",
+    "description": "Walks through registering an Intern InkStone account, creating an API key, and connecting the free research-model gateway to DSH as an OpenAI-compatible provider.",
+    "detail": "docs/DETAIL.md"
+  }
+}
